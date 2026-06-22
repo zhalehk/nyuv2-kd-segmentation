@@ -1,0 +1,11 @@
+# Install PyTorch SEPARATELY with the CUDA build from https://pytorch.org/get-started/locally/
+# (a plain `pip install torch` can silently grab the CPU-only wheel — then no GPU!)
+# torch
+# torchvision
+
+segmentation-models-pytorch
+torchmetrics
+numpy
+pillow
+tqdm
+matplotlib

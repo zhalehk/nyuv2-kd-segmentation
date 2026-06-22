@@ -1,0 +1,6 @@
+model,params_M,fps,mIoU,pixel_acc
+Teacher RN50,32.53,12.6,0.3486,0.6617
+Teacher RN101,51.52,4.9,0.3468,0.6674
+Student (baseline),14.34,23.4,0.2967,0.6232
+Student + KD (RN50),14.34,61.0,0.2962,0.6319
+Student + KD (RN101),14.34,20.4,0.3009,0.6275
